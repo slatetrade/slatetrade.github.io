@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://slatetrade.xyz/sitemap.xml
