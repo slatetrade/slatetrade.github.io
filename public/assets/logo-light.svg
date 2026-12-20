@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
   <rect width="100" height="100" fill="#FFFFFF"/>
-  <polyline points="22,30 22,22 30,22" stroke="#0B0D11" stroke-width="1.15" opacity="0.5"/>
-  <polyline points="78,70 78,78 70,78" stroke="#0B0D11" stroke-width="1.15" opacity="0.5"/>
-  <polyline points="52.2,42.2 82,18 57.8,47.8" stroke="#0B0D11" stroke-width="1.65" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/>
-  <polyline points="47.8,57.8 18,82 42.2,52.2" stroke="#0B0D11" stroke-width="1.65" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/>
-  <line x1="45.8" y1="45.8" x2="54.2" y2="54.2" stroke="#0B0D11" stroke-width="1.65"/>
+  <polyline points="18,32 18,18 32,18" stroke="#0F1115" stroke-width="3.2" opacity="0.92"/>
+  <polyline points="82,68 82,82 68,82" stroke="#0F1115" stroke-width="3.2" opacity="0.92"/>
+  <polyline points="50.8,41 81,19 59,49.2" stroke="#0F1115" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/>
+  <polyline points="49.2,59 19,81 41,50.8" stroke="#0F1115" stroke-width="2.6" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/>
+  <line x1="45" y1="45" x2="55" y2="55" stroke="#0F1115" stroke-width="2.6"/>
 </svg>
