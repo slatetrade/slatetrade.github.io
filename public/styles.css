@@ -690,6 +690,24 @@ img {
   border-bottom: 1px solid var(--border);
 }
 
+.product-hero-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.product-hero-mark {
+  width: 28px;
+  height: 28px;
+  display: block;
+  flex-shrink: 0;
+}
+
 .page-hero h1 {
   margin: 0 0 18px;
   max-width: 780px;
