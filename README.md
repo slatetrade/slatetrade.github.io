@@ -13,6 +13,13 @@ All publishable static files live under `public/`:
 - `/products/slate-carry/` — Slate Carry native Apple funding & carry terminal preview and early access.
 - `/company/` — About Slate Software Limited, delivery roadmap, and direct contact channels.
 
+## Brand Assets
+
+- `public/favicon.svg` — Browser favicon (`C3-B` open chevron caliper mark on `#06080C`).
+- `public/assets/logo-mark.svg` — Transparent pure-vector `currentColor` mark.
+- `public/assets/logo-dark.svg` / `public/assets/logo-light.svg` — Square vector marks on obsidian (`#06080C`) and white (`#FFFFFF`).
+- `public/assets/logo-avatar-1024.png` / `public/assets/logo-avatar-light-1024.png` — 1024×1024 PNG avatars for GitHub organization and social profiles.
+
 ## Local Preview
 
 ```sh
