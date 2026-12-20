@@ -1,19 +1,25 @@
-# slatetrade.xyz
+# SlateTrade Official Website
 
-Official static website for **SlateTrade**, **Slate Carry**, and the **TideSift** open-source Rust protocol ecosystem, operated by **Slate Software Limited**.
+Static multi-page corporate website for **SlateTrade** (`slatetrade.xyz`), operated by **Slate Software Limited**.
 
-## Structure
+## Site Structure
 
-- `public/` — zero-build static site (`index.html`, `styles.css`, `app.js`, `favicon.svg`, `404.html`, `robots.txt`, `sitemap.xml`, `_headers`, and optimized WebP previews in `public/assets/`).
-- `.github/workflows/pages.yml` — deploys `public/` to GitHub Pages on pushes to `main`.
+All publishable static files live under `public/`:
 
-## Local preview
+- `/` (`public/index.html`) — Corporate overview, 4-layer architecture stack, product matrix, engineering principles, and open-source index.
+- `/products/tidesift/` — TideSift 12-repository interactive Rust SDK matrix and upcoming Historical Market Data (Parquet).
+- `/products/fulmar/` — Fulmar Sans-I/O HTTP/1.1, HTTP/2, HTTP/3, and WebSocket protocol family.
+- `/products/karat/` — Karat compile-time-checked exact financial numerics.
+- `/products/slate-carry/` — Slate Carry native Apple funding & carry terminal preview and early access.
+- `/company/` — About Slate Software Limited, delivery roadmap, and direct contact channels.
+
+## Local Preview
 
 ```sh
-python3 -m http.server 8080 --directory public
+python3 -m http.server 8000 -d public
 ```
 
 ## Deployment
 
-- **GitHub Pages:** automatically deployed from `public/` via `.github/workflows/pages.yml` to `https://slatetrade.github.io/`.
-- **Cloudflare Pages (`slatetrade.xyz`):** connect `slatetrade/slatetrade.github.io`, leave **Build command** empty, set **Build output directory** to `public`, and attach custom domain `slatetrade.xyz`.
+- **GitHub Pages**: Automatically deployed from `public/` via `.github/workflows/pages.yml` on push to `main`.
+- **Cloudflare Pages**: Connect this repository with build command empty and build output directory set to `public`.
