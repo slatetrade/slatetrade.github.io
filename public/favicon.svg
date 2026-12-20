@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
   <rect x="4" y="4" width="92" height="92" rx="20" fill="#0A0B0E"/>
-  <polyline points="18,32 18,18 32,18" stroke="#F2F4F7" stroke-width="4.8" opacity="0.92"/>
-  <polyline points="82,68 82,82 68,82" stroke="#F2F4F7" stroke-width="4.8" opacity="0.92"/>
-  <polyline points="50.8,41 81,19 59,49.2" stroke="#F2F4F7" stroke-width="4.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/>
-  <polyline points="49.2,59 19,81 41,50.8" stroke="#F2F4F7" stroke-width="4.2" stroke-linejoin="miter" stroke-miterlimit="10" stroke-linecap="butt"/>
-  <line x1="45" y1="45" x2="55" y2="55" stroke="#F2F4F7" stroke-width="4.2"/>
+  <polygon points="73.81,16.00 48.41,41.58 50.83,43.28 63.97,30.04 56.03,46.92 58.46,48.62" fill="#F2F4F7"/>
+  <polygon points="26.19,84.00 51.59,58.42 49.17,56.72 36.03,69.96 43.97,53.08 41.54,51.38" fill="#F2F4F7"/>
+  <polygon points="44.12,47.57 45.71,45.31 55.88,52.43 54.29,54.69" fill="#F2F4F7"/>
+  <polygon points="37.38,41.16 60.45,23.99 40.93,43.65 29.14,68.71" fill="#F2F4F7" opacity="0.85"/>
+  <polygon points="62.62,58.84 70.86,31.29 59.07,56.35 39.55,76.01" fill="#F2F4F7" opacity="0.85"/>
 </svg>
