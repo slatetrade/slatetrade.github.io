@@ -501,7 +501,7 @@ img {
    ========================================================================== */
 
 .hero {
-  padding: 112px 0 72px;
+  padding: 112px 0 96px;
   border-bottom: 1px solid var(--border);
 }
 
@@ -531,31 +531,6 @@ img {
   align-items: center;
   gap: 20px;
   flex-wrap: wrap;
-}
-
-/* Unboxed 4-Column Stat Bar */
-.stat-row {
-  margin-top: 76px;
-  padding-top: 32px;
-  border-top: 1px solid var(--border);
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 32px;
-}
-
-.stat-val {
-  font-family: "JetBrains Mono", monospace;
-  font-size: 22px;
-  font-weight: 500;
-  letter-spacing: -0.025em;
-  color: var(--ink);
-  margin-bottom: 6px;
-}
-
-.stat-desc {
-  font-size: 13px;
-  line-height: 1.5;
-  color: var(--ink-muted);
 }
 
 /* ==========================================================================
@@ -817,7 +792,6 @@ img {
    Clean Tables & Underline Filters
    ========================================================================== */
 
-.stat-row > *,
 .spec-strip > *,
 .split-2 > *,
 .editorial-grid-3 > *,
@@ -1241,7 +1215,6 @@ img {
     gap: 44px;
   }
 
-  .stat-row,
   .spec-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -1298,7 +1271,7 @@ img {
   }
 
   .hero {
-    padding: 56px 0 48px;
+    padding: 56px 0 56px;
   }
 
   .hero h1 {
@@ -1309,16 +1282,6 @@ img {
   .hero-lead {
     font-size: 16px;
     margin-bottom: 28px;
-  }
-
-  .stat-row {
-    margin-top: 48px;
-    padding-top: 24px;
-    gap: 24px 20px;
-  }
-
-  .stat-val {
-    font-size: 19px;
   }
 
   .page-hero {
