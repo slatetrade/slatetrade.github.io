@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Company, Roadmap &amp; Contact | SlateTrade</title>
-  <meta name="description" content="About SlateTrade and Slate Software Limited: engineering principles, shipping roadmap, open-source commitments, and institutional contact channels.">
+  <meta name="description" content="About SlateTrade and Slate Software Limited: delivery roadmap, engineering principles, and direct contact channels.">
   <meta name="theme-color" content="#FFFFFF">
   <link rel="canonical" href="https://slatetrade.xyz/company/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
 
   <script>
@@ -28,11 +28,11 @@
   <header class="site-header">
     <div class="container header-inner">
       <div class="header-left">
-        <a class="brand" href="/" aria-label="SlateTrade Home">
+        <a class="brand" href="/" aria-label="SlateTrade">
           <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
-            <rect x="4" y="4" width="92" height="92" rx="18" fill="#0A2540"/>
+            <rect x="4" y="4" width="92" height="92" rx="18" fill="#0F1115"/>
             <path d="M18 54 V30 Q18 18 30 18 H70 Q82 18 82 30 H66 Q54 30 48 42 Q42 54 30 54 H18 Z" fill="#FFFFFF"/>
-            <path d="M82 46 V70 Q82 82 70 82 H30 Q18 82 18 70 H34 Q46 70 52 58 Q58 46 70 46 H82 Z" fill="#94A3B8"/>
+            <path d="M82 46 V70 Q82 82 70 82 H30 Q18 82 18 70 H34 Q46 70 52 58 Q58 46 70 46 H82 Z" fill="#9CA3B0"/>
             <path d="M19 63 H31 Q45 63 52 47 Q59 33 81 33" fill="none" stroke="#3B82F6" stroke-width="5" stroke-linecap="round"/>
           </svg>
           <span>SlateTrade</span>
@@ -40,91 +40,55 @@
 
         <nav class="primary-nav" aria-label="Primary">
           <div class="nav-item" id="products-nav-item">
-            <button id="products-trigger" class="nav-trigger" type="button" aria-expanded="false" aria-controls="products-mega-menu">
+            <button id="products-trigger" class="nav-trigger" type="button" aria-expanded="false" aria-controls="products-menu">
               <span data-i18n="navProducts">Products</span>
               <svg class="nav-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M6 8l4 4 4-4"/>
               </svg>
             </button>
-
-            <div id="products-mega-menu" class="mega-menu" role="region" aria-label="Products">
-              <div class="mega-grid">
-                <div class="mega-col">
-                  <div class="mega-col-label" data-i18n="megaColData">Data &amp; Exchange SDKs</div>
-                  <a class="mega-item" href="/products/tidesift/">
-                    <div class="mega-item-head">
-                      <span class="mega-item-title" data-i18n="megaTideSdkTitle">TideSift SDKs</span>
-                      <span class="badge badge-live" data-i18n="badgeOpenSource">Open Source</span>
-                    </div>
-                    <span class="mega-item-desc" data-i18n="megaTideSdkDesc">11 native Sans-I/O Rust exchange workspaces and shared tidecurl transport.</span>
-                  </a>
-                  <a class="mega-item" href="/products/tidesift/#market-data">
-                    <div class="mega-item-head">
-                      <span class="mega-item-title" data-i18n="megaTideDataTitle">TideSift Market Data</span>
-                      <span class="badge badge-upcoming" data-i18n="badgeUpcoming">Upcoming</span>
-                    </div>
-                    <span class="mega-item-desc" data-i18n="megaTideDataDesc">Gap-audited L2 orderbooks, trades, funding ticks, and OI in Parquet.</span>
-                  </a>
-                </div>
-                <div class="mega-col">
-                  <div class="mega-col-label" data-i18n="megaColInfra">Core Infrastructure</div>
-                  <a class="mega-item" href="/products/fulmar/">
-                    <div class="mega-item-head">
-                      <span class="mega-item-title" data-i18n="megaFulmarTitle">Fulmar</span>
-                      <span class="badge badge-live" data-i18n="badgeOpenSource">Open Source</span>
-                    </div>
-                    <span class="mega-item-desc" data-i18n="megaFulmarDesc">Sans-I/O HTTP/1.1, HTTP/2, HTTP/3, and WebSocket protocol state machines.</span>
-                  </a>
-                  <a class="mega-item" href="/products/karat/">
-                    <div class="mega-item-head">
-                      <span class="mega-item-title" data-i18n="megaKaratTitle">Karat</span>
-                      <span class="badge badge-live" data-i18n="badgeOpenSource">Open Source</span>
-                    </div>
-                    <span class="mega-item-desc" data-i18n="megaKaratDesc">Compile-time-checked exact financial numerics up to 308 decimal digits.</span>
-                  </a>
-                </div>
-                <div class="mega-col">
-                  <div class="mega-col-label" data-i18n="megaColApps">Applications</div>
-                  <a class="mega-item" href="/products/slate-carry/">
-                    <div class="mega-item-head">
-                      <span class="mega-item-title" data-i18n="megaCarryTitle">Slate Carry</span>
-                      <span class="badge badge-beta" data-i18n="badgeEarlyAccess">Early Access</span>
-                    </div>
-                    <span class="mega-item-desc" data-i18n="megaCarryDesc">Native Apple cross-venue funding and carry intelligence terminal.</span>
-                  </a>
-                </div>
-              </div>
-              <div class="mega-footer">
-                <span data-i18n="megaFooterLead">Modular trading stack built in Rust by Slate Software Limited.</span>
-                <div class="mega-footer-links"><a href="/#products" data-i18n="megaFooterAll">View all products →</a></div>
-              </div>
+            <div id="products-menu" class="products-menu" role="region" aria-label="Products">
+              <a class="menu-link" href="/products/tidesift/">
+                <div class="menu-link-head"><span class="menu-link-title">TideSift</span><span class="status-tag"><span class="status-dot live"></span><span data-i18n="statusOpenSource">Open Source</span></span></div>
+                <span class="menu-link-desc" data-i18n="menuTideDesc">11 venue-native Rust SDKs and upcoming Parquet historical feeds.</span>
+              </a>
+              <a class="menu-link" href="/products/fulmar/">
+                <div class="menu-link-head"><span class="menu-link-title">Fulmar</span><span class="status-tag"><span class="status-dot live"></span><span data-i18n="statusOpenSource">Open Source</span></span></div>
+                <span class="menu-link-desc" data-i18n="menuFulmarDesc">Sans-I/O HTTP/1.1, HTTP/2, HTTP/3, and WebSocket state machines.</span>
+              </a>
+              <a class="menu-link" href="/products/karat/">
+                <div class="menu-link-head"><span class="menu-link-title">Karat</span><span class="status-tag"><span class="status-dot live"></span><span data-i18n="statusOpenSource">Open Source</span></span></div>
+                <span class="menu-link-desc" data-i18n="menuKaratDesc">Compile-time-checked exact fixed-point numerics up to 308 digits.</span>
+              </a>
+              <a class="menu-link" href="/products/slate-carry/">
+                <div class="menu-link-head"><span class="menu-link-title">Slate Carry</span><span class="status-tag"><span class="status-dot beta"></span><span data-i18n="statusEarlyAccess">Early Access</span></span></div>
+                <span class="menu-link-desc" data-i18n="menuCarryDesc">Native macOS funding-rate and perpetual carry terminal.</span>
+              </a>
+              <div class="menu-divider"></div>
+              <a class="menu-subrow" href="/products/tidesift/#market-data">
+                <span data-i18n="menuMarketData">TideSift Historical Market Data</span>
+                <span class="status-tag"><span class="status-dot upcoming"></span><span data-i18n="statusUpcoming">Upcoming</span></span>
+              </a>
             </div>
           </div>
-
-          <a class="nav-link" href="/#architecture" data-i18n="navArch">Architecture</a>
-          <a class="nav-link" href="/#open-source" data-i18n="navOpenSource">Open Source</a>
+          <a class="nav-link" href="/#engineering" data-i18n="navEngineering">Engineering</a>
           <a class="nav-link" href="/company/" aria-current="page" data-i18n="navCompany">Company</a>
         </nav>
       </div>
 
       <div class="header-actions">
-        <button id="lang-toggle" class="ctrl-btn" type="button" aria-label="切换到中文">中文</button>
-        <button id="theme-toggle" class="ctrl-btn icon-only" type="button" aria-label="Switch to dark mode">
-          <svg class="icon-sun" style="display:none" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <button id="lang-toggle" class="quiet-ctrl" type="button" aria-label="切换到中文">中文</button>
+        <button id="theme-toggle" class="quiet-ctrl" type="button" aria-label="Switch to dark mode">
+          <svg class="icon-sun" style="display:none" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
           </svg>
-          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
           </svg>
         </button>
-        <a class="ctrl-btn icon-only" href="https://github.com/slatetrade" target="_blank" rel="noopener noreferrer" aria-label="SlateTrade on GitHub">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55 0-.27-.01-1-.02-1.96-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.04 11.04 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
-          </svg>
-        </a>
+        <a class="quiet-ctrl header-github-link" href="https://github.com/slatetrade" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a class="btn btn-primary btn-sm header-contact-btn" href="/company/#contact" data-i18n="navContact">Contact</a>
-        <button id="mobile-menu-btn" class="ctrl-btn icon-only mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menu">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <button id="mobile-menu-btn" class="quiet-ctrl mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
             <path d="M4 7h16M4 12h16M4 17h16"/>
           </svg>
         </button>
@@ -132,147 +96,106 @@
     </div>
 
     <div id="mobile-drawer" class="mobile-drawer">
-      <div class="mobile-section-label" data-i18n="navProducts">Products</div>
-      <a class="mobile-link" href="/products/tidesift/"><span data-i18n="megaTideSdkTitle">TideSift SDKs</span><span class="badge badge-live" data-i18n="badgeOpenSource">Open Source</span></a>
-      <a class="mobile-link" href="/products/tidesift/#market-data"><span data-i18n="megaTideDataTitle">TideSift Market Data</span><span class="badge badge-upcoming" data-i18n="badgeUpcoming">Upcoming</span></a>
-      <a class="mobile-link" href="/products/fulmar/"><span data-i18n="megaFulmarTitle">Fulmar</span><span class="badge badge-live" data-i18n="badgeOpenSource">Open Source</span></a>
-      <a class="mobile-link" href="/products/karat/"><span data-i18n="megaKaratTitle">Karat</span><span class="badge badge-live" data-i18n="badgeOpenSource">Open Source</span></a>
-      <a class="mobile-link" href="/products/slate-carry/"><span data-i18n="megaCarryTitle">Slate Carry</span><span class="badge badge-beta" data-i18n="badgeEarlyAccess">Early Access</span></a>
-      <div class="mobile-section-label" data-i18n="navCompany">Company</div>
-      <a class="mobile-link" href="/#architecture" data-i18n="navArch">Architecture</a>
-      <a class="mobile-link" href="/#open-source" data-i18n="navOpenSource">Open Source</a>
-      <a class="mobile-link" href="/company/" data-i18n="footerLinkCompany">About &amp; Roadmap</a>
+      <div class="mobile-group-label" data-i18n="navProducts">Products</div>
+      <a class="mobile-link" href="/products/tidesift/"><span>TideSift</span><span class="status-tag" data-i18n="statusOpenSource">Open Source</span></a>
+      <a class="mobile-link" href="/products/fulmar/"><span>Fulmar</span><span class="status-tag" data-i18n="statusOpenSource">Open Source</span></a>
+      <a class="mobile-link" href="/products/karat/"><span>Karat</span><span class="status-tag" data-i18n="statusOpenSource">Open Source</span></a>
+      <a class="mobile-link" href="/products/slate-carry/"><span>Slate Carry</span><span class="status-tag" data-i18n="statusEarlyAccess">Early Access</span></a>
+      <div class="mobile-group-label" data-i18n="navCompany">Company</div>
+      <a class="mobile-link" href="/#engineering" data-i18n="navEngineering">Engineering</a>
+      <a class="mobile-link" href="/company/" data-i18n="footerAbout">About &amp; Roadmap</a>
       <a class="mobile-link" href="/company/#contact" data-i18n="navContact">Contact</a>
     </div>
   </header>
 
   <main>
-    <!-- Company Hero -->
     <section class="page-hero">
-      <div class="container page-hero-grid">
-        <div>
-          <div class="breadcrumbs">
-            <a href="/">SlateTrade</a>
-            <span>/</span>
-            <span data-i18n="navCompany">Company</span>
-          </div>
-          <h1 data-i18n="coHeroTitle">Building verifiable software for electronic markets.</h1>
-          <p class="page-hero-sub" data-i18n="coHeroSub">
-            SlateTrade is developed by Slate Software Limited. We build open-source protocol engines, venue-native Rust SDKs, normalized historical datasets, and native trading intelligence software.
-          </p>
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="/">SlateTrade</a><span>/</span><span data-i18n="navCompany">Company</span>
         </div>
+        <h1 data-i18n="coTitle">Verifiable software for electronic markets.</h1>
+        <p class="page-hero-lead" data-i18n="coLead">
+          SlateTrade is developed by Slate Software Limited. We build open-source Rust protocol engines, venue-native exchange SDKs, normalized historical datasets, and native financial software.
+        </p>
 
-        <aside class="spec-box">
-          <div class="spec-box-row">
-            <span class="spec-box-key" data-i18n="coSpecEntity">Operating Entity</span>
-            <span class="spec-box-val" data-i18n="coSpecEntityVal">Slate Software Limited</span>
+        <div class="spec-strip">
+          <div>
+            <div class="spec-label" data-i18n="coSpec1Label">Operating Entity</div>
+            <div class="spec-value" data-i18n="coSpec1Val">Slate Software Limited</div>
           </div>
-          <div class="spec-box-row">
-            <span class="spec-box-key" data-i18n="coSpecFocus">Core Domain</span>
-            <span class="spec-box-val" data-i18n="coSpecFocusVal">Trading Infrastructure &amp; Market Data</span>
+          <div>
+            <div class="spec-label" data-i18n="coSpec2Label">Focus</div>
+            <div class="spec-value" data-i18n="coSpec2Val">Trading Infrastructure &amp; Data</div>
           </div>
-          <div class="spec-box-row">
-            <span class="spec-box-key" data-i18n="coSpecStack">Primary Stack</span>
-            <span class="spec-box-val" data-i18n="coSpecStackVal">Rust · Native Apple (Swift)</span>
+          <div>
+            <div class="spec-label" data-i18n="coSpec3Label">Stack</div>
+            <div class="spec-value" data-i18n="coSpec3Val">Rust · Swift (macOS)</div>
           </div>
-          <div class="spec-box-row">
-            <span class="spec-box-key" data-i18n="coSpecContact">Direct Email</span>
-            <span class="spec-box-val mono"><a href="mailto:hello@slatetrade.xyz">hello@slatetrade.xyz</a></span>
+          <div>
+            <div class="spec-label" data-i18n="coSpec4Label">Email</div>
+            <div class="spec-value mono"><a href="mailto:hello@slatetrade.xyz">hello@slatetrade.xyz</a></div>
           </div>
-        </aside>
+        </div>
       </div>
     </section>
 
-    <!-- Roadmap -->
-    <section id="roadmap" class="band band-subtle">
+    <section id="roadmap" class="section">
       <div class="container">
-        <div class="section-header">
-          <span class="kicker" data-i18n="coRoadKicker">DELIVERY ROADMAP</span>
-          <h2 data-i18n="coRoadTitle">Shipping methodically, layer by layer.</h2>
-          <p data-i18n="coRoadSub">Protocol correctness and test coverage come before client distribution and institutional data pipelines.</p>
+        <div class="section-head-stack">
+          <h2 class="section-title" data-i18n="coRoadTitle">Roadmap</h2>
         </div>
 
-        <div class="hairline-grid grid-3">
-          <article class="grid-cell">
-            <div class="product-cell-top">
-              <span class="product-category">PHASE 01</span>
-              <span class="badge badge-live" data-i18n="badgeShipped">Shipped</span>
-            </div>
+        <div class="editorial-grid-3">
+          <div class="editorial-col">
+            <span class="status-tag" style="margin-bottom:12px;"><span class="status-dot live"></span><span data-i18n="statusShipped">Shipped</span></span>
             <h3 data-i18n="road1Title">Open-Source Foundation</h3>
-            <ul class="spec-bullets" style="margin-bottom:0;">
+            <ul class="clean-list">
               <li data-i18n="road1I1">11 Perp &amp; Spot CLOB Rust SDKs (Layer 0–2)</li>
-              <li data-i18n="road1I2">tidecurl shared utilities &amp; unified transport</li>
-              <li data-i18n="road1I3">96%–99.95% offline line coverage, Miri &amp; 15 CI targets</li>
-              <li data-i18n="road1I4">Public Fulmar &amp; Karat Rust workspaces</li>
+              <li data-i18n="road1I2">tidecurl shared utilities and unified transport</li>
+              <li data-i18n="road1I3">96%–99.95% offline line coverage, Miri, and 15 CI targets</li>
+              <li data-i18n="road1I4">Public Fulmar and Karat Rust workspaces</li>
             </ul>
-          </article>
+          </div>
 
-          <article class="grid-cell">
-            <div class="product-cell-top">
-              <span class="product-category">PHASE 02</span>
-              <span class="badge badge-beta" data-i18n="badgeInProgress">In Progress</span>
-            </div>
-            <h3 data-i18n="road2Title">Beta &amp; Market Data Pipeline</h3>
-            <ul class="spec-bullets" style="margin-bottom:0;">
-              <li data-i18n="road2I1">Slate Carry macOS early access &amp; TestFlight beta</li>
-              <li data-i18n="road2I2">24/7 Parquet L2 orderbook, funding &amp; OI archival pipeline</li>
+          <div class="editorial-col">
+            <span class="status-tag" style="margin-bottom:12px;"><span class="status-dot beta"></span><span data-i18n="statusInProgress">In Progress</span></span>
+            <h3 data-i18n="road2Title">Beta &amp; Historical Data</h3>
+            <ul class="clean-list">
+              <li data-i18n="road2I1">Slate Carry macOS live feed integration and early access</li>
+              <li data-i18n="road2I2">24/7 Parquet L2 orderbook, funding, and OI archival pipeline</li>
               <li data-i18n="road2I3">Zero-allocation selective JSON codec integration</li>
-              <li data-i18n="road2I4">Expanded CEX and official US equities venue adapters</li>
+              <li data-i18n="road2I4">Additional CEX and US equities venue adapters</li>
             </ul>
-          </article>
+          </div>
 
-          <article class="grid-cell">
-            <div class="product-cell-top">
-              <span class="product-category">PHASE 03</span>
-              <span class="badge badge-upcoming" data-i18n="badgePlanned">Planned</span>
-            </div>
-            <h3 data-i18n="road3Title">Universal &amp; Institutional</h3>
-            <ul class="spec-bullets" style="margin-bottom:0;">
-              <li data-i18n="road3I1">Universal Apple release (Mac, iPhone, iPad, Watch)</li>
-              <li data-i18n="road3I2">TideSift Historical Parquet &amp; Replay API</li>
+          <div class="editorial-col">
+            <span class="status-tag" style="margin-bottom:12px;"><span class="status-dot upcoming"></span><span data-i18n="statusPlanned">Planned</span></span>
+            <h3 data-i18n="road3Title">Multi-Platform &amp; Licensing</h3>
+            <ul class="clean-list">
+              <li data-i18n="road3I1">iOS, iPadOS, and watchOS companion apps with 24/7 alerts</li>
+              <li data-i18n="road3I2">TideSift Historical Parquet and Replay API</li>
               <li data-i18n="road3I3">Self-hostable zero-allocation feed node licensing</li>
-              <li data-i18n="road3I4">Cross-language Python, WebAssembly &amp; Swift bindings</li>
+              <li data-i18n="road3I4">Python, WebAssembly, and Swift bindings</li>
             </ul>
-          </article>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="band">
+    <section id="contact" class="section section-compact">
       <div class="container">
-        <div class="section-header">
-          <span class="kicker" data-i18n="coContactKicker">CONTACT &amp; INQUIRIES</span>
-          <h2 data-i18n="coContactTitle">Get in touch with SlateTrade.</h2>
-          <p data-i18n="coContactSub">Use the form below to compose a pre-addressed inquiry or email our team directly.</p>
-        </div>
-
-        <div class="hairline-grid grid-3" style="margin-bottom:36px;">
-          <article class="grid-cell">
-            <h3 class="pillar-title" data-i18n="coCh1Title">Early Access &amp; Beta</h3>
-            <p class="pillar-body" data-i18n="coCh1Body">Slate Carry macOS/iOS invitations and release updates.</p>
-          </article>
-          <article class="grid-cell">
-            <h3 class="pillar-title" data-i18n="coCh2Title">Market Data &amp; Licensing</h3>
-            <p class="pillar-body" data-i18n="coCh2Body">TideSift historical Parquet datasets and Fulmar/feed licensing.</p>
-          </article>
-          <article class="grid-cell">
-            <h3 class="pillar-title" data-i18n="coCh3Title">Open Source &amp; Security</h3>
-            <p class="pillar-body" data-i18n="coCh3Body">Protocol questions, venue adapters, and responsible security reports.</p>
-          </article>
-        </div>
-
-        <div class="callout-banner" style="display:block;">
-          <form class="inline-form" style="margin-top:0;" data-contact-form data-subject="SlateTrade Inquiry" novalidate>
-            <input class="text-input" type="email" autocomplete="email" required placeholder="name@company.com" data-i18n-placeholder="formPlaceholder" aria-label="Email address">
-            <button class="btn btn-primary" type="submit" data-i18n="formBtn">Compose Inquiry</button>
-          </form>
-          <div class="form-status" data-form-status role="status" aria-live="polite"></div>
-          <div class="direct-contact-row">
-            <span data-i18n="formDirect">Direct email:</span>
-            <code>hello@slatetrade.xyz</code>
-            <button class="copy-link" type="button" data-copy-email data-i18n="formCopy">Copy address</button>
-          </div>
+        <h2 class="section-title" data-i18n="coContactTitle">Contact</h2>
+        <p class="section-sub" data-i18n="coContactSub">For TideSift Market Data, Slate Carry early access, commercial licensing, or open-source security inquiries.</p>
+        <form class="inline-form" data-contact-form data-subject="SlateTrade Inquiry" novalidate>
+          <input class="text-input" type="email" autocomplete="email" required placeholder="name@company.com" data-i18n-placeholder="formPlaceholder" aria-label="Email address">
+          <button class="btn btn-primary" type="submit" data-i18n="formBtn">Compose Inquiry</button>
+        </form>
+        <div class="form-status" data-form-status role="status" aria-live="polite"></div>
+        <div class="direct-row">
+          <span data-i18n="formDirect">Direct email:</span>
+          <code>hello@slatetrade.xyz</code>
+          <button class="copy-btn" type="button" data-copy-email data-i18n="formCopy">Copy</button>
         </div>
       </div>
     </section>
@@ -284,29 +207,26 @@
         <div>
           <a class="brand" href="/">
             <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
-              <rect x="4" y="4" width="92" height="92" rx="18" fill="#0A2540"/>
+              <rect x="4" y="4" width="92" height="92" rx="18" fill="#0F1115"/>
               <path d="M18 54 V30 Q18 18 30 18 H70 Q82 18 82 30 H66 Q54 30 48 42 Q42 54 30 54 H18 Z" fill="#FFFFFF"/>
-              <path d="M82 46 V70 Q82 82 70 82 H30 Q18 82 18 70 H34 Q46 70 52 58 Q58 46 70 46 H82 Z" fill="#94A3B8"/>
+              <path d="M82 46 V70 Q82 82 70 82 H30 Q18 82 18 70 H34 Q46 70 52 58 Q58 46 70 46 H82 Z" fill="#9CA3B0"/>
               <path d="M19 63 H31 Q45 63 52 47 Q59 33 81 33" fill="none" stroke="#3B82F6" stroke-width="5" stroke-linecap="round"/>
             </svg>
             <span>SlateTrade</span>
           </a>
-          <p class="footer-brand-desc" data-i18n="footerBrandDesc">Deterministic trading infrastructure, open-source protocol engines, market data pipelines, and native financial software.</p>
+          <p class="footer-desc" data-i18n="footerDesc">Deterministic trading infrastructure, open-source Rust protocols, market data, and native financial software.</p>
         </div>
-
         <div>
-          <h4 class="footer-col-title" data-i18n="footerColProducts">Products</h4>
+          <h4 class="footer-heading" data-i18n="footerColProducts">Products</h4>
           <ul class="footer-links">
-            <li><a href="/products/tidesift/" data-i18n="megaTideSdkTitle">TideSift SDKs</a></li>
-            <li><a href="/products/tidesift/#market-data" data-i18n="megaTideDataTitle">TideSift Market Data</a></li>
-            <li><a href="/products/fulmar/" data-i18n="megaFulmarTitle">Fulmar</a></li>
-            <li><a href="/products/karat/" data-i18n="megaKaratTitle">Karat</a></li>
-            <li><a href="/products/slate-carry/" data-i18n="megaCarryTitle">Slate Carry</a></li>
+            <li><a href="/products/tidesift/">TideSift</a></li>
+            <li><a href="/products/fulmar/">Fulmar</a></li>
+            <li><a href="/products/karat/">Karat</a></li>
+            <li><a href="/products/slate-carry/">Slate Carry</a></li>
           </ul>
         </div>
-
         <div>
-          <h4 class="footer-col-title" data-i18n="footerColResources">Open Source</h4>
+          <h4 class="footer-heading" data-i18n="footerColOpenSource">Open Source</h4>
           <ul class="footer-links">
             <li><a href="https://github.com/tidesift" target="_blank" rel="noopener noreferrer">github.com/tidesift ↗</a></li>
             <li><a href="https://github.com/slatetrade/fulmar" target="_blank" rel="noopener noreferrer">slatetrade/fulmar ↗</a></li>
@@ -314,25 +234,24 @@
             <li><a href="https://crates.io/crates/tidecurl-transport" target="_blank" rel="noopener noreferrer">crates.io / tidecurl ↗</a></li>
           </ul>
         </div>
-
         <div>
-          <h4 class="footer-col-title" data-i18n="footerColCompany">Company</h4>
+          <h4 class="footer-heading" data-i18n="footerColCompany">Company</h4>
           <ul class="footer-links">
-            <li><a href="/company/" data-i18n="footerLinkCompany">About &amp; Roadmap</a></li>
-            <li><a href="/#architecture" data-i18n="footerLinkArch">System Architecture</a></li>
-            <li><a href="/company/#contact" data-i18n="footerLinkContact">Contact &amp; Inquiries</a></li>
+            <li><a href="/company/" data-i18n="footerAbout">About &amp; Roadmap</a></li>
+            <li><a href="/#engineering" data-i18n="footerEngineering">Engineering</a></li>
+            <li><a href="/company/#contact" data-i18n="footerContact">Contact</a></li>
             <li><a href="mailto:hello@slatetrade.xyz">hello@slatetrade.xyz</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <div class="footer-legal-bar">
+        <div class="footer-legal">
           <span data-i18n="footerCopy">© 2026 Slate Software Limited. All rights reserved.</span>
-          <span class="mono" style="font-size:12px;" data-i18n="footerRegion">Built in Rust · Non-custodial software</span>
+          <span class="mono" style="font-size:12px;" data-i18n="footerMeta">Rust · Native macOS · Non-custodial</span>
         </div>
         <p class="footer-disclaimer" data-i18n="footerDisclaimer">
-          Disclaimer: SlateTrade, Slate Carry, Fulmar, Karat, and the TideSift open-source SDKs are independent software tools provided "as is" and "as available" for informational, analytics, and software development purposes only. Nothing on this website constitutes financial, investment, trading, legal, or tax advice. Digital asset, perpetual futures, and derivatives trading involve substantial risk of loss. All third-party exchange names and trademarks belong to their respective owners and do not imply affiliation or endorsement.
+          Disclaimer: SlateTrade, Slate Carry, Fulmar, Karat, and the TideSift open-source SDKs are independent software tools provided "as is" and "as available" for informational, analytics, and software development purposes only. Nothing on this site constitutes financial, investment, trading, legal, or tax advice. Digital asset, perpetual futures, and derivatives trading involve substantial risk of loss. All third-party exchange names and trademarks belong to their respective owners and do not imply affiliation or endorsement.
         </p>
       </div>
     </div>
