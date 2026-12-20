@@ -24,7 +24,7 @@
     })();
   </script>
 </head>
-<body data-page="fulmar">
+<body>
   <header class="site-header">
     <div class="container header-inner">
       <div class="header-left">
@@ -41,42 +41,41 @@
         <nav class="primary-nav" aria-label="Primary">
           <div class="nav-item" id="products-nav-item">
             <button id="products-trigger" class="nav-trigger" type="button" aria-expanded="false" aria-controls="products-menu">
-              <span data-i18n="navProducts">Products</span>
+              <span>Products</span>
               <svg class="nav-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M6 8l4 4 4-4"/>
               </svg>
             </button>
             <div id="products-menu" class="products-menu" role="region" aria-label="Products">
               <a class="menu-link" href="/products/tidesift/">
-                <div class="menu-link-head"><span class="menu-link-title">TideSift</span><span class="status-tag"><span class="status-dot live"></span><span data-i18n="statusOpenSource">Open Source</span></span></div>
-                <span class="menu-link-desc" data-i18n="menuTideDesc">11 venue-native Rust SDKs and upcoming Parquet historical feeds.</span>
+                <div class="menu-link-head"><span class="menu-link-title">TideSift</span><span class="status-tag"><span class="status-dot live"></span><span>Open Source</span></span></div>
+                <span class="menu-link-desc">11 venue-native Rust SDKs and upcoming Parquet historical feeds.</span>
               </a>
               <a class="menu-link" href="/products/fulmar/">
-                <div class="menu-link-head"><span class="menu-link-title">Fulmar</span><span class="status-tag"><span class="status-dot live"></span><span data-i18n="statusOpenSource">Open Source</span></span></div>
-                <span class="menu-link-desc" data-i18n="menuFulmarDesc">Sans-I/O HTTP/1.1, HTTP/2, HTTP/3, and WebSocket state machines.</span>
+                <div class="menu-link-head"><span class="menu-link-title">Fulmar</span><span class="status-tag"><span class="status-dot live"></span><span>Open Source</span></span></div>
+                <span class="menu-link-desc">Sans-I/O HTTP/1.1, HTTP/2, HTTP/3, and WebSocket state machines.</span>
               </a>
               <a class="menu-link" href="/products/karat/">
-                <div class="menu-link-head"><span class="menu-link-title">Karat</span><span class="status-tag"><span class="status-dot live"></span><span data-i18n="statusOpenSource">Open Source</span></span></div>
-                <span class="menu-link-desc" data-i18n="menuKaratDesc">Compile-time-checked exact fixed-point numerics up to 308 digits.</span>
+                <div class="menu-link-head"><span class="menu-link-title">Karat</span><span class="status-tag"><span class="status-dot live"></span><span>Open Source</span></span></div>
+                <span class="menu-link-desc">Compile-time-checked exact fixed-point numerics up to 308 digits.</span>
               </a>
               <a class="menu-link" href="/products/slate-carry/">
-                <div class="menu-link-head"><span class="menu-link-title">Slate Carry</span><span class="status-tag"><span class="status-dot beta"></span><span data-i18n="statusEarlyAccess">Early Access</span></span></div>
-                <span class="menu-link-desc" data-i18n="menuCarryDesc">Native macOS funding-rate and perpetual carry terminal.</span>
+                <div class="menu-link-head"><span class="menu-link-title">Slate Carry</span><span class="status-tag"><span class="status-dot beta"></span><span>Early Access</span></span></div>
+                <span class="menu-link-desc">Native macOS funding-rate and perpetual carry terminal.</span>
               </a>
               <div class="menu-divider"></div>
               <a class="menu-subrow" href="/products/tidesift/#market-data">
-                <span data-i18n="menuMarketData">TideSift Historical Market Data</span>
-                <span class="status-tag"><span class="status-dot upcoming"></span><span data-i18n="statusUpcoming">Upcoming</span></span>
+                <span>TideSift Historical Market Data</span>
+                <span class="status-tag"><span class="status-dot upcoming"></span><span>Upcoming</span></span>
               </a>
             </div>
           </div>
-          <a class="nav-link" href="/#engineering" data-i18n="navEngineering">Engineering</a>
-          <a class="nav-link" href="/company/" data-i18n="navCompany">Company</a>
+          <a class="nav-link" href="/#engineering">Engineering</a>
+          <a class="nav-link" href="/company/">Company</a>
         </nav>
       </div>
 
       <div class="header-actions">
-        <button id="lang-toggle" class="quiet-ctrl" type="button" aria-label="切换到中文">中文</button>
         <button id="theme-toggle" class="quiet-ctrl" type="button" aria-label="Switch to dark mode">
           <svg class="icon-sun" style="display:none" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
@@ -86,7 +85,7 @@
           </svg>
         </button>
         <a class="quiet-ctrl header-github-link" href="https://github.com/slatetrade/fulmar" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a class="btn btn-primary btn-sm header-contact-btn" href="/company/#contact" data-i18n="navContact">Contact</a>
+        <a class="btn btn-primary btn-sm header-contact-btn" href="/company/#contact">Contact</a>
         <button id="mobile-menu-btn" class="quiet-ctrl mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menu">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
             <path d="M4 7h16M4 12h16M4 17h16"/>
@@ -96,15 +95,15 @@
     </div>
 
     <div id="mobile-drawer" class="mobile-drawer">
-      <div class="mobile-group-label" data-i18n="navProducts">Products</div>
-      <a class="mobile-link" href="/products/tidesift/"><span>TideSift</span><span class="status-tag" data-i18n="statusOpenSource">Open Source</span></a>
-      <a class="mobile-link" href="/products/fulmar/"><span>Fulmar</span><span class="status-tag" data-i18n="statusOpenSource">Open Source</span></a>
-      <a class="mobile-link" href="/products/karat/"><span>Karat</span><span class="status-tag" data-i18n="statusOpenSource">Open Source</span></a>
-      <a class="mobile-link" href="/products/slate-carry/"><span>Slate Carry</span><span class="status-tag" data-i18n="statusEarlyAccess">Early Access</span></a>
-      <div class="mobile-group-label" data-i18n="navCompany">Company</div>
-      <a class="mobile-link" href="/#engineering" data-i18n="navEngineering">Engineering</a>
-      <a class="mobile-link" href="/company/" data-i18n="footerAbout">About &amp; Roadmap</a>
-      <a class="mobile-link" href="/company/#contact" data-i18n="navContact">Contact</a>
+      <div class="mobile-group-label">Products</div>
+      <a class="mobile-link" href="/products/tidesift/"><span>TideSift</span><span class="status-tag">Open Source</span></a>
+      <a class="mobile-link" href="/products/fulmar/"><span>Fulmar</span><span class="status-tag">Open Source</span></a>
+      <a class="mobile-link" href="/products/karat/"><span>Karat</span><span class="status-tag">Open Source</span></a>
+      <a class="mobile-link" href="/products/slate-carry/"><span>Slate Carry</span><span class="status-tag">Early Access</span></a>
+      <div class="mobile-group-label">Company</div>
+      <a class="mobile-link" href="/#engineering">Engineering</a>
+      <a class="mobile-link" href="/company/">About &amp; Roadmap</a>
+      <a class="mobile-link" href="/company/#contact">Contact</a>
     </div>
   </header>
 
@@ -112,33 +111,33 @@
     <section class="page-hero">
       <div class="container">
         <div class="breadcrumbs">
-          <a href="/">SlateTrade</a><span>/</span><a href="/#products" data-i18n="crumbProducts">Products</a><span>/</span><span>Fulmar</span>
+          <a href="/">SlateTrade</a><span>/</span><a href="/#products">Products</a><span>/</span><span>Fulmar</span>
         </div>
-        <h1 data-i18n="fmTitle">Sans-I/O HTTP/1.1, HTTP/2, HTTP/3, and WebSocket protocol cores.</h1>
-        <p class="page-hero-lead" data-i18n="fmLead">
+        <h1>Sans-I/O HTTP/1.1, HTTP/2, HTTP/3, and WebSocket protocol cores.</h1>
+        <p class="page-hero-lead">
           Fulmar implements modern network protocols as pure Rust state machines completely decoupled from sockets, clocks, threads, and async runtimes.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://github.com/slatetrade/fulmar" target="_blank" rel="noopener noreferrer" data-i18n="fmBtnGithub">slatetrade/fulmar ↗</a>
-          <a class="text-link" href="/company/#contact" data-i18n="fmBtnContact">Licensing &amp; inquiries</a>
+          <a class="btn btn-primary" href="https://github.com/slatetrade/fulmar" target="_blank" rel="noopener noreferrer">slatetrade/fulmar ↗</a>
+          <a class="text-link" href="/company/#contact">Licensing &amp; inquiries</a>
         </div>
 
         <div class="spec-strip">
           <div>
-            <div class="spec-label" data-i18n="fmSpec1Label">Protocols</div>
-            <div class="spec-value mono" data-i18n="fmSpec1Val">HTTP/1.1 · H2 · H3 · WS</div>
+            <div class="spec-label">Protocols</div>
+            <div class="spec-value mono">HTTP/1.1 · H2 · H3 · WS</div>
           </div>
           <div>
-            <div class="spec-label" data-i18n="fmSpec2Label">Model</div>
-            <div class="spec-value" data-i18n="fmSpec2Val">Pure Sans-I/O state machines</div>
+            <div class="spec-label">Model</div>
+            <div class="spec-value">Pure Sans-I/O state machines</div>
           </div>
           <div>
-            <div class="spec-label" data-i18n="fmSpec3Label">Footprint</div>
-            <div class="spec-value mono" data-i18n="fmSpec3Val">no_std / no-alloc core</div>
+            <div class="spec-label">Footprint</div>
+            <div class="spec-value mono">no_std / no-alloc core</div>
           </div>
           <div>
-            <div class="spec-label" data-i18n="fmSpec4Label">Extensions</div>
-            <div class="spec-value mono" data-i18n="fmSpec4Val">RFC 7692 permessage-deflate</div>
+            <div class="spec-label">Extensions</div>
+            <div class="spec-value mono">RFC 7692 permessage-deflate</div>
           </div>
         </div>
       </div>
@@ -147,8 +146,8 @@
     <section class="section">
       <div class="container">
         <div class="section-head-stack">
-          <h2 class="section-title" data-i18n="fmCodeTitle">State-machine interface</h2>
-          <p class="section-sub" data-i18n="fmCodeSub">Feed inbound wire bytes and monotonic timestamps; poll structured events and outbound buffers with zero hidden allocations.</p>
+          <h2 class="section-title">State-machine interface</h2>
+          <p class="section-sub">Feed inbound wire bytes and monotonic timestamps; poll structured events and outbound buffers with zero hidden allocations.</p>
         </div>
 
         <div class="code-frame">
@@ -179,25 +178,25 @@ state.handle_inbound(wire_bytes, now)?;
     <section class="section">
       <div class="container">
         <div class="section-head-stack" style="margin-bottom:28px;">
-          <h2 class="section-title" data-i18n="fmCratesTitle">Workspace modules</h2>
+          <h2 class="section-title">Workspace modules</h2>
         </div>
 
         <div class="table-wrap">
           <table class="data-table">
             <thead>
               <tr>
-                <th data-i18n="fmThCrate">Crate</th>
-                <th data-i18n="fmThRole">Responsibility</th>
-                <th data-i18n="fmThTier">Tier</th>
+                <th>Crate</th>
+                <th>Responsibility</th>
+                <th>Tier</th>
               </tr>
             </thead>
             <tbody>
-              <tr><td class="td-name">http-semantics</td><td data-i18n="fmC1Role">Version-independent HTTP message, method, status, and header semantics</td><td class="mono">no_std / alloc</td></tr>
-              <tr><td class="td-name">uri-proto</td><td data-i18n="fmC2Role">Zero-copy URI parsing, normalization, and resolution primitives</td><td class="mono">no_std / no-alloc</td></tr>
-              <tr><td class="td-name">formdata-proto</td><td data-i18n="fmC3Role">Streaming multipart/form-data encoder and parser state machine</td><td class="mono">no_std / alloc</td></tr>
-              <tr><td class="td-name">h1 / h2 / h3-proto</td><td data-i18n="fmC4Role">HTTP/1.1, HTTP/2 (HPACK/streams), and HTTP/3 framing state machines</td><td class="mono">Sans-I/O core</td></tr>
-              <tr><td class="td-name">websocket-proto</td><td data-i18n="fmC5Role">RFC 6455 WebSocket framing, masking, control frames, and RFC 7692 deflate</td><td class="mono">no_std / alloc</td></tr>
-              <tr><td class="td-name">fulmar-reactor · fulmar-compio</td><td data-i18n="fmC6Role">Optional pluggable async I/O drivers behind explicit feature flags</td><td class="mono">std · io_uring / kqueue</td></tr>
+              <tr><td class="td-name">http-semantics</td><td>Version-independent HTTP message, method, status, and header semantics</td><td class="mono">no_std / alloc</td></tr>
+              <tr><td class="td-name">uri-proto</td><td>Zero-copy URI parsing, normalization, and resolution primitives</td><td class="mono">no_std / no-alloc</td></tr>
+              <tr><td class="td-name">formdata-proto</td><td>Streaming multipart/form-data encoder and parser state machine</td><td class="mono">no_std / alloc</td></tr>
+              <tr><td class="td-name">h1 / h2 / h3-proto</td><td>HTTP/1.1, HTTP/2 (HPACK/streams), and HTTP/3 framing state machines</td><td class="mono">Sans-I/O core</td></tr>
+              <tr><td class="td-name">websocket-proto</td><td>RFC 6455 WebSocket framing, masking, control frames, and RFC 7692 deflate</td><td class="mono">no_std / alloc</td></tr>
+              <tr><td class="td-name">fulmar-reactor · fulmar-compio</td><td>Optional pluggable async I/O drivers behind explicit feature flags</td><td class="mono">std · io_uring / kqueue</td></tr>
             </tbody>
           </table>
         </div>
@@ -218,10 +217,10 @@ state.handle_inbound(wire_bytes, now)?;
             </svg>
             <span>SlateTrade</span>
           </a>
-          <p class="footer-desc" data-i18n="footerDesc">Deterministic trading infrastructure, open-source Rust protocols, market data, and native financial software.</p>
+          <p class="footer-desc">Deterministic trading infrastructure, open-source Rust protocols, market data, and native financial software.</p>
         </div>
         <div>
-          <h4 class="footer-heading" data-i18n="footerColProducts">Products</h4>
+          <h4 class="footer-heading">Products</h4>
           <ul class="footer-links">
             <li><a href="/products/tidesift/">TideSift</a></li>
             <li><a href="/products/fulmar/">Fulmar</a></li>
@@ -230,7 +229,7 @@ state.handle_inbound(wire_bytes, now)?;
           </ul>
         </div>
         <div>
-          <h4 class="footer-heading" data-i18n="footerColOpenSource">Open Source</h4>
+          <h4 class="footer-heading">Open Source</h4>
           <ul class="footer-links">
             <li><a href="https://github.com/tidesift" target="_blank" rel="noopener noreferrer">github.com/tidesift ↗</a></li>
             <li><a href="https://github.com/slatetrade/fulmar" target="_blank" rel="noopener noreferrer">slatetrade/fulmar ↗</a></li>
@@ -239,11 +238,11 @@ state.handle_inbound(wire_bytes, now)?;
           </ul>
         </div>
         <div>
-          <h4 class="footer-heading" data-i18n="footerColCompany">Company</h4>
+          <h4 class="footer-heading">Company</h4>
           <ul class="footer-links">
-            <li><a href="/company/" data-i18n="footerAbout">About &amp; Roadmap</a></li>
-            <li><a href="/#engineering" data-i18n="footerEngineering">Engineering</a></li>
-            <li><a href="/company/#contact" data-i18n="footerContact">Contact</a></li>
+            <li><a href="/company/">About &amp; Roadmap</a></li>
+            <li><a href="/#engineering">Engineering</a></li>
+            <li><a href="/company/#contact">Contact</a></li>
             <li><a href="mailto:hello@slatetrade.xyz">hello@slatetrade.xyz</a></li>
           </ul>
         </div>
@@ -251,10 +250,10 @@ state.handle_inbound(wire_bytes, now)?;
 
       <div class="footer-bottom">
         <div class="footer-legal">
-          <span data-i18n="footerCopy">© 2026 Slate Software Limited. All rights reserved.</span>
-          <span class="mono" style="font-size:12px;" data-i18n="footerMeta">Rust · Native macOS · Non-custodial</span>
+          <span>© 2026 Slate Software Limited. All rights reserved.</span>
+          <span class="mono" style="font-size:12px;">Rust · Native macOS · Non-custodial</span>
         </div>
-        <p class="footer-disclaimer" data-i18n="footerDisclaimer">
+        <p class="footer-disclaimer">
           Disclaimer: SlateTrade, Slate Carry, Fulmar, Karat, and the TideSift open-source SDKs are independent software tools provided "as is" and "as available" for informational, analytics, and software development purposes only. Nothing on this site constitutes financial, investment, trading, legal, or tax advice. Digital asset, perpetual futures, and derivatives trading involve substantial risk of loss. All third-party exchange names and trademarks belong to their respective owners and do not imply affiliation or endorsement.
         </p>
       </div>
