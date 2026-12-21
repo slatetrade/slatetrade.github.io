@@ -484,7 +484,8 @@ img {
 }
 
 .breadcrumbs {
-  display: inline-flex;
+  display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 8px;
   font-size: 13px;
@@ -691,10 +692,10 @@ img {
 }
 
 .product-hero-lockup {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: 10px;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
   font-size: 16px;
   font-weight: 600;
   letter-spacing: -0.02em;
